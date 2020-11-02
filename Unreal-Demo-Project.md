@@ -54,4 +54,12 @@ If using the siggraphCamera, you also need to open up the level blueprint, and r
 
 If you want Box-1 from Studio to control the virtual camera, you have to change the target name to prop:L:Box-1 for example
 
+## Issues
 
+File a bug in [GitHub Issues](https://github.com/RokokoElectronics/rokoko-studio-unreal-sample-project/issues)
+
+## License
+
+Copyright (c) Rokoko Electronics ApS. All rights reserved.
+
+Licensed under the [GNU GPLv3](https://github.com/RokokoElectronics/rokoko-studio-unreal-sample-project/blob/master/LICENSE.md) License.
