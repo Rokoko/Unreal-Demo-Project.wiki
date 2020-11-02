@@ -24,22 +24,24 @@ The project comes with dependencies for the plugins "Rokoko Studio Live", "Steam
 
 ![](https://github.com/Rokoko/Unreal-Demo-Project/raw/Rasmus-patch-1/Images/unrealViewport.PNG?raw=true)
 
-If you want to learn more about the basics of setting up a Smartsuit with Unreal Engine, you can watch this tutorial: https://www.youtube.com/watch?v=ibawBo0d4gk (replace with new video)
+If you want to learn more about the basics of setting up your own character for streaming from Rokoko Studio to Unreal Engine, you can watch this tutorial: https://www.youtube.com/watch?v=ibawBo0d4gk (replace with new video)
 
 Or take a look at the **Rokoko Studio Live Plugin for Unreal Engine documentation**: https://github.com/Rokoko/rokoko-studio-live-unreal-engine/wiki/Rokoko-Studio-Live-Plugin-for-Unreal-Engine
 
 
 ## Getting Started for Streaming
 
-The demo project has our mime character already set up for streaming from Rokoko Studio. You will only need to insert your Rokoko actor name from Studio into the animation blueprint.
+The demo project has our mime character already set up for streaming from Rokoko Studio. You will only need to insert your Rokoko actor name from Studio into the animation blueprint and hit "apply".
 
-In order to use face and tracker information, you'll first need to setup a connection between Rokoko Studio and Unreal Engine through Live Link. This is the format we currently stream the information for face and trackers in, though you can still use the suit without Live Link. 
+![](https://github.com/Rokoko/Unreal-Demo-Project/blob/Rasmus-patch-1/Images/AnimBP.PNG?raw=true) 
 
-In Rokoko Studio, set up live streaming as normal. For the unreal project we are using the port 14043 for suits and 14045 for virtual production. 
+![](https://github.com/Rokoko/Unreal-Demo-Project/blob/Rasmus-patch-1/Images/RokokoActorName.PNG?raw=true) ![](https://github.com/Rokoko/Unreal-Demo-Project/blob/Rasmus-patch-1/Images/RokokoActorNameStudio.PNG?raw=true)
 
-In Unreal, go to window - Live Link. Add a source, and choose "Rokoko Studio Source". Choose "Studio", and click "Okay". 
+Then enable Unreal streaming from Rokoko Studio and hit play in the Unreal editor. 
 
-Rokoko is now streaming any live suits/trackers/faces, and Unreal Engine is now looking for the live link stream whenever play mode in the editor is activated. 
+![](https://github.com/Rokoko/Unreal-Demo-Project/blob/Rasmus-patch-1/Images/LiveStream.PNG?raw=true) ![](https://github.com/Rokoko/rokoko-studio-live-unreal-engine/raw/rasmusRokoko-patch-1/Images/UnrealPannel.gif)
+
+Rokoko Studio is now streaming live to Unreal Engine. 
 
 ## Virtual Camera Setup
 
