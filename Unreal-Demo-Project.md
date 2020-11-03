@@ -2,7 +2,7 @@
 
 [Rokoko Studio](https://www.rokoko.com/en/products/studio) is a powerful and intuitive software for recording, visualizing and exporting motion capture.
 
-This Demo project let's you star up a scene with a character already set up for Rokoko Studio livestreaming for you to test out and learn how the Rokoko Studio Live works. 
+This Demo project let's you start up a scene with a character already set up for Rokoko Studio live streaming for you to test out and learn how the Rokoko Studio Live works. 
 
 ---
 
